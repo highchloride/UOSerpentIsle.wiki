@@ -1,0 +1,1 @@
+Please visit [UO Serpent Isle](www.uoserpentisle.com) for in-depth information regarding this project.
